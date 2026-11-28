@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Backend SIGEM PyME
 
 API REST construida con Node.js, Express y MySQL. Requiere Node.js 20 o superior.
@@ -47,3 +48,6 @@ database/
   seeds/        datos iniciales
 tests/          pruebas automatizadas
 ```
+=======
+
+>>>>>>> 3498a8d7867711644ccd3f0b7029811141df578e
